@@ -1,0 +1,9 @@
+{
+  "name": "reflective",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter server dev",
+    "build": "pnpm --filter server build && pnpm --filter extension build"
+  }
+}

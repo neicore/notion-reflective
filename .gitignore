@@ -1,0 +1,34 @@
+node_modules/
+dist/
+.env
+*.local
+
+# Extension build output
+extension/dist/
+
+# Server build output
+server/dist/
+
+# pnpm
+.pnpm-store/
+
+# Docs / planning / non-code
+BLOG_POST.md
+REFLECTIVE_SPEC.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Claude
+.claude/
